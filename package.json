@@ -1,0 +1,29 @@
+{
+  "name": "whoami-terminal",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "test": "vitest run",
+    "test:watch": "vitest"
+  },
+  "dependencies": {
+    "@fontsource-variable/jetbrains-mono": "^5.3.1",
+    "@fontsource/instrument-serif": "^5.3.1",
+    "dompurify": "^3.5.1",
+    "marked": "^18.4.2",
+    "vue": "^3.5.48",
+    "vue-router": "^4.6.5"
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "^4.3.5",
+    "@vitejs/plugin-vue": "^6.1.2",
+    "jsdom": "^28.0.1",
+    "tailwindcss": "^4.3.5",
+    "vite": "^8.4.4",
+    "vitest": "^5.1.2"
+  }
+}
