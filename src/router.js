@@ -8,12 +8,6 @@ const routes = [
     meta: { title: 'osaDev' },
   },
   {
-    path: '/classic',
-    name: 'classic',
-    component: () => import('./pages/ClassicPage.vue'),
-    meta: { title: 'osaDev - Classic' },
-  },
-  {
     path: '/:pathMatch(.*)*',
     redirect: '/',
   },
